@@ -1,0 +1,92 @@
+  
+        body {
+            background-color: rgb(15, 15, 15);
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #111;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #06861c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(26, 14, 196);
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero img {
+            width: 80%;
+            max-width: 700px;
+            border-radius: 15px;
+        }
+
+        h2 {
+            color: lightblue;
+            text-align: center;
+        }
+
+        .cars {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .car {
+            background-color: #222;
+            width: 280px;
+            padding: 15px;
+            text-align: center;
+            border: 2px solid lightblue;
+            border-radius: 12px;
+        }
+
+        .car img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: lightblue;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: deepskyblue;
+        }
+
+        .about, .contact {
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+            color: lightblue;
+        }
+
+    

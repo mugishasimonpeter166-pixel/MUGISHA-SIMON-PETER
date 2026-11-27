@@ -1,0 +1,39 @@
+
+
+.nav-links{
+    background-color: rgb(169, 250, 144);
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    border: 25px;
+    font-size: 20px;
+}
+.nav links li a{
+    color: rgb(46, 35, 35);
+    text-decoration: none;
+    font-size: 20px;
+}
+.mydiv{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+    
+}
+.mydiv div{
+    padding: 10px;
+    background-color: rgb(241, 145, 145);
+    margin: 15px;
+    justify-content: space-between;
+}
+    
+
+
+
+
+
+
+
+
+
